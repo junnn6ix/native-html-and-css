@@ -1,9 +1,225 @@
-<html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THML & CSS | Ahmad Fawazi</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="https://fonts.cdnfonts.com/css/google-sans" rel="stylesheet" />
+    <link
+      href="https://fonts.cdnfonts.com/css/space-grotesk"
+      rel="stylesheet" />
+  </head>
 
-<head>
-</head>
+  <body>
+    <!-- Navbar -->
+    <header class="">
+      <nav class="logo">
+        <h1>Ahmad Fawazi</h1>
+        <span>.jun</span>
+      </nav>
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+    </header>
 
-<body>
-</body>
+    <!-- Home:hero section -->
+    <section id="home" class="home">
+      <div>
+        <h1>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis
+          libero
+        </h1>
+        <a href="#" class="button">Click here...</a>
+      </div>
+    </section>
 
+    <!-- About section -->
+    <section id="about">
+      <div class="container">
+        <h1 class="title">About</h1>
+        <p class="section-desc">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam
+          assumenda enim, suscipit praesentium distinctio rerum sed dicta sunt!
+          Nemo soluta pariatur ea delectus vitae.
+        </p>
+        <div class="about-content">
+          <div class="profile">
+            <div class="img"></div>
+            <!-- <img
+              src="img/profile.jpg"
+              class="profile-picture"
+              alt="Profile Picture of Ahmad Fawazi" /> -->
+          </div>
+          <div class="profile-details">
+            <h2>Hey There!<br /><span>Jun's</span> Here...</h2>
+            <div class="details">
+              <div class="detail">
+                <ion-icon name="person-circle-outline" class="icon"></ion-icon>
+                <h3>Ahmad Fawazi</h3>
+              </div>
+              <div class="detail">
+                <ion-icon name="school-outline" class="icon"></ion-icon>
+                <h3>Sekolah Tinggi Teknologi Cipasung</h3>
+              </div>
+              <div class="detail">
+                <ion-icon name="briefcase-outline" class="icon"></ion-icon>
+                <h3>Informatics Engineering</h3>
+              </div>
+              <div class="detail">
+                <div class="detail">
+                  <ion-icon name="location-outline" class="icon"></ion-icon>
+                  <h3>Tasikmalaya</h3>
+                </div>
+              </div>
+            </div>
+            <p class="p">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel dolor
+              laudantium, deserunt eum labore fugiat itaque molestiae rem esse
+              aperiam asperiores consequuntur voluptatum aliquam?
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About:more section -->
+    <section class="more-about">
+      <div class="container">
+        <h1 class="title">More About Me</h1>
+        <p class="section-desc">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam
+          assumenda enim, suscipit praesentium distinctio rerum sed dicta sunt!
+          Nemo soluta pariatur ea delectus vitae.
+        </p>
+
+        <!-- Favorite Films -->
+        <div class="films">
+          <h2 class="films-title">Favorite Films</h2>
+          <p>Here's my top #3 films</p>
+          <!-- <ul>
+            <li>Kingdom of Heaven (2005)</li>
+            <li>Gladiator (2000)</li>
+            <li>Oppenheimer (2023)</li>
+          </ul> -->
+          <div class="film-card">
+            <div class="film">
+              <!-- <img src="img/film1.jpg" alt="" /> -->
+              <div class="film-detail">
+                <h3>Kingdom of Heaven <span>2005</span></h3>
+                <p>
+                  Kingdom of Heaven is a 2005 epic historical drama film
+                  directed and produced by Ridley Scott and written by William
+                  Monahan.
+                  <a
+                    href="http://en.wikipedia.org/wiki/Kingdom_of_Heaven_(film)"
+                    target="_blank">
+                    Wikipedia</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="film">
+              <!-- <img src="img/film1.jpg" alt="" /> -->
+              <div class="film-detail">
+                <h3>Gladiator <span>2000</span></h3>
+                <p>
+                  Gladiator is a 2000 epic historical drama film directed by
+                  Ridley Scott and written by David Franzoni, John Logan, and
+                  William Nicholson from a story by Franzoni.
+                  <a
+                    href="https://en.wikipedia.org/wiki/Gladiator_(2000_film)"
+                    target="_blank">
+                    Wikipedia</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="film">
+              <!-- <img src="img/film1.jpg" alt="" /> -->
+              <div class="film-detail film3">
+                <h3>Oppenheimer <span>2023</span></h3>
+                <p>
+                  Oppenheimer is a 2023 epic biographical thriller film written,
+                  co-produced, and directed by Christopher Nolan. It follows the
+                  life of J. Robert Oppenheimer, the American theoretical
+                  physicist who helped develop the first nuclear weapons during
+                  World War II.
+                  <a
+                    href="https://en.wikipedia.org/wiki/Oppenheimer_(film)"
+                    target="_blank">
+                    Wikipedia</a
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Weekly Schedule -->
+        <div class="schedule">
+          <h2 class="schedule-title">Weekly Schedules</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci
+            natus dicta, eum recusandae ad in tenetur eius accusantium magnam
+            quam beatae fugit, sit id!
+          </p>
+
+          <div class="weekly-schedule" role="region" tabindex="0">
+            <table>
+              <caption>
+                My Weekly Schedule
+              </caption>
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>Task</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Sunday</td>
+                  <td>Jogging</td>
+                </tr>
+                <tr>
+                  <td>Monday</td>
+                  <td>Reading, Learning</td>
+                </tr>
+                <tr>
+                  <td>Tuesday</td>
+                  <td>Go to college</td>
+                </tr>
+                <tr>
+                  <td>Wednesday</td>
+                  <td>Go to college</td>
+                </tr>
+                <tr>
+                  <td>Thursday</td>
+                  <td>Go to college</td>
+                </tr>
+                <tr>
+                  <td>Friday</td>
+                  <td>Go to college</td>
+                </tr>
+                <tr>
+                  <td>Saturday</td>
+                  <td>Libur</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  </body>
 </html>
