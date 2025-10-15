@@ -649,6 +649,67 @@ footer .container .right p {
   font-size: 0.75rem;
 }
 
+/* index:blog */
+.blog-small .container .blog1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: white;
+  padding: 1rem;
+  border-radius: 30px;
+  margin-bottom: 2rem;
+  border: 1px solid #dededf;
+}
+
+.blog-small .container .blog1 img {
+  width: 300px;
+  height: 150px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.blog-small .container .blog1 .blog-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.blog-small .container .blog1 .blog-details h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.blog-small .container .blog1 h2 span {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #4b4b4b;
+}
+
+.blog-small .blog1 .blog-details .author {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.blog-small .blog1 .blog-details .author .author-icon {
+  font-size: 1.2rem;
+}
+
+.blog-small .container .blog1 .blog-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 15%;
+}
+
+.blog-small .container .blog1 .blog-icons .blog-icon {
+  font-size: 2rem;
+}
+
 /* Responsive */
 @media (max-width: 640px) {
   header {
