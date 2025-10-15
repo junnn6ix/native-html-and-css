@@ -662,6 +662,11 @@ footer .container .right p {
   border: 1px solid #dededf;
 }
 
+.blog-small .container .blog1:hover {
+  transition: 0.3s ease-in-out;
+  transform: scale(1.005);
+}
+
 .blog-small .container .blog1 img {
   width: 300px;
   height: 150px;
@@ -691,11 +696,55 @@ footer .container .right p {
 .blog-small .blog1 .blog-details .author {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 2rem;
+  font-weight: 600;
 }
 
 .blog-small .blog1 .blog-details .author .author-icon {
-  font-size: 1.2rem;
+  font-size: 0.85rem;
+  width: 26px;
+  height: 26px;
+  background-color: greenyellow;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: visible;
+  box-sizing: border-box;
+}
+
+.blog-small .blog1 .blog-details .author .author-icon2 {
+  font-size: 0.85rem;
+  width: 26px;
+  height: 26px;
+  background-color: orangered;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  right: -20px;
+  bottom: 0;
+  outline: 2px solid white;
+}
+
+/* .blog-small .container .blog-details p {
+  position: relative;
+} */
+
+.blog-small .container .blog-details p a {
+  font-weight: 800;
+  /* position: absolute;
+  padding: 0 10px;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.5) 10%,
+    white 100%
+  );
+  bottom: 0;
+  right: 12rem; */
 }
 
 .blog-small .container .blog1 .blog-icons {
