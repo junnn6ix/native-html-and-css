@@ -650,6 +650,15 @@ footer .container .right p {
 }
 
 /* index:blog */
+.blog-small {
+  width: 100vw;
+  min-height: 100vh;
+}
+
+.blog-small .container h1 {
+  margin-bottom: 2rem;
+}
+
 .blog-small .container .blog1 {
   display: flex;
   flex-direction: row;
@@ -658,7 +667,7 @@ footer .container .right p {
   background-color: white;
   padding: 1rem;
   border-radius: 30px;
-  margin-bottom: 2rem;
+  margin-bottom: 1rem;
   border: 1px solid #dededf;
 }
 
