@@ -97,24 +97,21 @@ header .nav-menu ul {
   gap: 0.5rem;
 }
 
-header .nav-menu ul li {
+header .nav-menu ul li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.05rem;
+  font-weight: 500;
   padding: 12px 16px;
   border-radius: 30px;
   transition: all 0.3s;
 }
 
-header .nav-menu ul li:hover {
-  background-color: white;
-}
-
-header .nav-menu ul li a {
-  color: white;
-  font-size: 1.1rem;
-  font-weight: 500;
-}
-
-header .nav-menu ul li:hover a {
+header .nav-menu ul li a:hover {
   color: black;
+  background-color: white;
   transition: all 0.3s;
 }
 
