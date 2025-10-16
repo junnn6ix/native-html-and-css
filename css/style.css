@@ -428,6 +428,7 @@ header .nav-menu ul li a:hover {
 .cv {
   display: flex;
   flex-direction: column;
+  font-family: "times new roman", serif;
 }
 
 .cv .cv-head {
@@ -443,6 +444,7 @@ header .nav-menu ul li a:hover {
   gap: 1rem;
   flex-direction: column;
   justify-content: space-between;
+  width: 60%;
 }
 
 .cv .cv-head .cv-head-left h2 {
@@ -459,6 +461,7 @@ header .nav-menu ul li a:hover {
   width: 200px;
   height: 250px;
   background: url(../img/profile.jpg);
+  border: 1px solid #dededf;
 }
 
 .cv .cv-head .cv-img {
