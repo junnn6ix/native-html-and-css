@@ -699,6 +699,12 @@ footer .container .right p {
   color: #4b4b4b;
 }
 
+.blog-small .container .blog1 .blog-details p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  letter-spacing: 1px;
+}
+
 .blog-small .blog1 .blog-details .author,
 /* Styling for blog.html */
 #blog .container .blog-head .blog-details .author {
