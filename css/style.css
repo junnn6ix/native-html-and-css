@@ -304,7 +304,7 @@ header .nav-menu ul li a:hover {
   flex-direction: row;
   gap: 1rem;
   width: 300px;
-  height: 400px;
+  height: 360px;
   position: relative;
   background: url(../img/film1.jpg);
   background-size: cover;
