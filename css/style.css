@@ -22,6 +22,10 @@ ul {
   /* list-style: none; */
 }
 
+.font-code {
+  font-family: "Google Sans Code", monospace;
+}
+
 .button {
   padding: 16px 20px;
   background-color: white;
