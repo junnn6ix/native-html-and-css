@@ -285,6 +285,29 @@
           </p>
 
           <p class="bold">Try this form:</p>
+          <form>
+            <div>
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name" />
+            </div>
+            <div>
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" />
+            </div>
+            <div>
+              <label for="subject">Subject:</label>
+              <select name="selectedSubject" id="subject">
+                <option value="subject1">Subject 1</option>
+                <option value="subject2">Subject 2</option>
+                <option value="subject3">Subject 3</option>
+              </select>
+            </div>
+            <div>
+              <label for="message">Message:</label>
+              <textarea name="message" id="message" rows="3"></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+          </form>
 
           <span class="divider"></span>
 

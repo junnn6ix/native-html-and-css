@@ -1154,6 +1154,64 @@ footer .container .right p {
   object-fit: cover;
 }
 
+#blog .blog-main form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #dededf;
+  border-radius: 12px;
+}
+
+#blog .blog-main form div {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+#blog .blog-main form div input,
+#blog .blog-main form div select,
+#blog .blog-main form div textarea,
+#blog .blog-main form div option,
+#blog .blog-main form button {
+  background-color: #dededf;
+  padding: 10px;
+  border-radius: 12px;
+  outline: none;
+  border: none;
+  font-family: "Product Sans";
+}
+
+#blog .blog-main form div input:focus,
+#blog .blog-main form div select:focus,
+#blog .blog-main form div textarea:focus,
+#blog .blog-main form div option:focus {
+  outline: none;
+}
+
+#blog .blog-main form div label {
+  font-weight: 800;
+}
+
+#blog .blog-main form button {
+  font-weight: 800;
+  font-size: 1rem;
+  border-radius: 30px;
+  padding: 10px 20px;
+  margin-top: 1rem;
+}
+
+#blog .blog-main form button:hover {
+  transition: 0.3s ease-in-out;
+  background-color: black;
+  color: white;
+  border-radius: 60px;
+}
+
 /* Responsive */
 @media (max-width: 640px) {
   header {
