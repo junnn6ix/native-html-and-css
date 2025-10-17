@@ -137,11 +137,34 @@ header .nav-menu ul li a:hover {
   padding: 0 11rem;
   overflow: hidden;
   background-size: cover !important;
-  background: url(../img/bg.jpg);
+  /* background: url(../img/bg.jpg); */
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
 }
+
+/* Custom hero images for each page */
+.index-page {
+  background: url(../img/bg6.jpg);
+}
+
+.about-page {
+  background: url(../img/bg2.jpg);
+}
+
+.blog-page {
+  background: url(../img/bg3.jpg);
+}
+
+.contact-page {
+  background: url(../img/bg4.jpg);
+}
+
+.gallery-page {
+  background: url(../img/bg5.jpg);
+}
+
+/* end of custom hero image */
 
 .home div {
   margin: auto;
@@ -1014,7 +1037,7 @@ footer .container .right p {
   height: 100vh;
   display: flex;
   justify-content: center;
-  background: url(../img/bg.jpg);
+  /* background: url(../img/bg.jpg); */
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
