@@ -322,8 +322,9 @@ header .nav-menu ul li a:hover {
 .more-about .container .films .film-card {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   flex-direction: row;
+  gap: 1rem;
 }
 
 .more-about .container .films .film {
