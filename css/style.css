@@ -869,7 +869,7 @@ footer .container .right p {
   display: flex;
   flex-direction: column;
   gap: 1.1rem;
-  padding: 0 1rem 0 0.5rem;
+  padding: 1rem;
 }
 
 #blog .blog-main .blog-subtitle {
