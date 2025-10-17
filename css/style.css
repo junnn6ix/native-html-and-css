@@ -1139,12 +1139,14 @@ footer .container .right p {
 #gallery .container .gallery-container {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
   gap: 0.75rem;
 }
 
 #gallery .container .gallery-container .gallery-card {
-  width: calc(400px - 10%);
-  height: calc(300px - 10%);
+  width: 300px;
+  height: 200px;
   overflow: hidden;
   border-radius: 20px;
   position: relative;
