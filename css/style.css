@@ -924,6 +924,11 @@ footer .container .right p {
   font-size: 0.9rem;
 }
 
+#blog .blog-main table tr td {
+  font-family: "Google Sans Code", monospace;
+  font-size: 0.8rem;
+}
+
 .subtitle {
   margin: 1rem 0 0.5rem 0;
 }
@@ -962,9 +967,10 @@ footer .container .right p {
   background-color: #2d2d2d;
   border-radius: 12px;
   color: white;
-  font-family: "Courier New", Courier, monospace;
-  font-size: 0.9rem !important;
+  font-family: "Google Sans Code", monospace;
+  font-size: 0.8rem !important;
   position: relative;
+  overflow: hidden;
 }
 
 .tags {
@@ -979,7 +985,7 @@ footer .container .right p {
   background-color: red;
   font-weight: 800;
   font-family: "Product Sans", sans-serif;
-  border-radius: 2px;
+  border-radius: 6px;
   font-size: 1.2rem;
 }
 
