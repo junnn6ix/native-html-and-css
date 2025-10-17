@@ -1179,7 +1179,7 @@ footer .container .right p {
 #blog .blog-main form div option,
 #blog .blog-main form button {
   background-color: #dededf;
-  padding: 10px;
+  padding: 12px;
   border-radius: 12px;
   outline: none;
   border: none;
@@ -1204,12 +1204,15 @@ footer .container .right p {
   border-radius: 30px;
   padding: 16px 20px;
   margin-top: 1rem;
+  background-color: black;
+  color: white;
+  margin-bottom: 1.1rem;
 }
 
 #blog .blog-main form button:hover {
   transition: 0.3s ease-in-out;
-  background-color: black;
-  color: white;
+  background-color: #dededf;
+  color: black;
   border-radius: 60px;
 }
 
